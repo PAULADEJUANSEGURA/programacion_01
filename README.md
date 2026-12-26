@@ -18,8 +18,6 @@ Ejercicios de iniciación a la programación en **Java**, **pseudocódigo con PS
 
 Aplicaciones para practicar condicionales, bucles, clases y objetos.
 
-![Ejemplos de algoritmos en Java creados por Paula de Juan](java/img/JavaJavaDo_Paula_de_Juan_Developer_and_Big_Data.png)
-
 | Proyecto | Qué se practica |
 |---|---|
 | [JavaApp](java/JavaApp/src/javaapp/JavaApp.java) | Comprobar si un usuario es mayor de edad |
@@ -58,8 +56,6 @@ Algoritmos en pseudocódigo con extensión `.psc`. Para abrirlos y ejecutarlos h
 ## 🐍 Python
 
 Programas sencillos para practicar condicionales, bucles, funciones y listas.
-
-![Ejemplos de algoritmos en Python creados por Paula de Juan](python/img/Python_paula_de_juan.png)
 
 | Programa | Qué se practica |
 |---|---|
